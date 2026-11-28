@@ -370,7 +370,7 @@ If you believe you have found a vulnerability, **do not publish it as a GitHub i
 This repository is the **organization-level overview**, not the API manual for every CitOmni package.
 
 - For an individual package, start with its repository README and `composer.json`.
-- For cross-cutting concepts, see the [architecture reference](https://github.com/citomni/docs/blob/main/concepts/architecture.md), [runtime modes](https://github.com/citomni/docs/blob/main/concepts/runtime-modes.md), and [provider model](https://github.com/citomni/docs/blob/main/concepts/services-and-providers.md).
+- For cross-cutting concepts, see the [architecture reference](https://github.com/citomni/docs/blob/main/concepts/architecture.md), [runtime modes](https://github.com/citomni/docs/blob/main/concepts/runtime-modes.md), and the [provider guide tree](https://github.com/citomni/demo-provider).
 - For coding standards, see the [shared coding and documentation conventions](https://github.com/citomni/docs/blob/main/contribute/CONVENTIONS.md). Current package requirements and implementation take precedence if an older document has not yet been updated.
 - For contributions, read the [contribution guide](CONTRIBUTING.md) and the destination repository's specific instructions.
 

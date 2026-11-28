@@ -320,7 +320,7 @@ This adds a `Signed-off-by` trailer expressing the contributor's certification t
 
 - [CitOmni Architecture](https://github.com/citomni/docs/blob/main/concepts/architecture.md)
 - [Current Provider Skeleton](https://github.com/citomni/provider-skeleton)
-- [Provider Design Notes](https://github.com/citomni/docs/blob/main/concepts/services-and-providers.md) (verify examples against current Registry contracts)
+- [Demo Provider guide tree](https://github.com/citomni/demo-provider) (provider rules and tested reference code; the Registry rules are in `src/Boot/README.md`)
 - [Testing Guide](https://github.com/citomni/docs/blob/main/contribute/testing-guide.md)
 - [Coding & Documentation Conventions](https://github.com/citomni/docs/blob/main/contribute/CONVENTIONS.md)
 - [Security Policy](SECURITY.md)
