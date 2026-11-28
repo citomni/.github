@@ -113,7 +113,7 @@ Associative configuration values are merged recursively, and lists are replaced.
 
 Service registrations use their own precedence rules. Application maps override provider registrations, provider registrations override the mode baseline, and mode-specific application services override common application services. HTTP routes and CLI commands are separate dispatch maps, not configuration subtrees.
 
-See the [`citomni/kernel` manual](https://github.com/citomni/kernel/blob/main/README.md) and [architecture reference](https://github.com/citomni/docs/blob/main/concepts/architecture.md) for the detailed contracts.
+See the [`citomni/kernel` manual](https://github.com/citomni/kernel/blob/main/README.md) and the [Cfg access reference](https://github.com/citomni/docs/blob/main/reference/cfg-access.md) for the detailed contracts.
 
 ### Compiled runtime maps
 
@@ -370,7 +370,7 @@ If you believe you have found a vulnerability, **do not publish it as a GitHub i
 This repository is the **organization-level overview**, not the API manual for every CitOmni package.
 
 - For an individual package, start with its repository README and `composer.json`.
-- For cross-cutting concepts, see the [architecture reference](https://github.com/citomni/docs/blob/main/concepts/architecture.md), [runtime modes](https://github.com/citomni/docs/blob/main/concepts/runtime-modes.md), and the [provider guide tree](https://github.com/citomni/demo-provider).
+- For cross-cutting concepts, see [runtime modes](https://github.com/citomni/docs/blob/main/concepts/runtime-modes.md) and the guide trees for [application code](https://github.com/citomni/demo-app) and [provider packages](https://github.com/citomni/demo-provider).
 - For coding standards, see the [shared coding and documentation conventions](https://github.com/citomni/docs/blob/main/contribute/CONVENTIONS.md). Current package requirements and implementation take precedence if an older document has not yet been updated.
 - For contributions, read the [contribution guide](CONTRIBUTING.md) and the destination repository's specific instructions.
 

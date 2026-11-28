@@ -37,7 +37,7 @@ Then add [`citomni/http`](https://github.com/citomni/http) for a web application
 
 ## Built for predictable, efficient software
 
-CitOmni aims to spend CPU time, memory, and I/O on application work rather than framework machinery. Its performance philosophy is documented in the [architecture overview](https://github.com/citomni/docs/blob/main/concepts/architecture.md). A [historical shared-hosting measurement report](https://github.com/citomni/docs/blob/main/reports/2025-10-02-capacity-and-green-by-design.md) describes one specific workload; real applications and deployments should be measured independently.
+CitOmni aims to spend CPU time, memory, and I/O on application work rather than framework machinery. Its performance philosophy is documented in the [design goals of `citomni/kernel`](https://github.com/citomni/kernel#design-goals). A [historical shared-hosting measurement report](https://github.com/citomni/docs/blob/main/reports/2025-10-02-capacity-and-green-by-design.md) describes one specific workload; real applications and deployments should be measured independently.
 
 ---
 

@@ -318,7 +318,7 @@ This adds a `Signed-off-by` trailer expressing the contributor's certification t
 
 ## Reference documents
 
-- [CitOmni Architecture](https://github.com/citomni/docs/blob/main/concepts/architecture.md)
+- [Demo App guide tree](https://github.com/citomni/demo-app) (application layers, rules and tested reference code)
 - [Current Provider Skeleton](https://github.com/citomni/provider-skeleton)
 - [Demo Provider guide tree](https://github.com/citomni/demo-provider) (provider rules and tested reference code; the Registry rules are in `src/Boot/README.md`)
 - [Testing Guide](https://github.com/citomni/docs/blob/main/contribute/testing-guide.md)
