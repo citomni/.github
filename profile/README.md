@@ -6,7 +6,7 @@ CitOmni is a **modular PHP 8.5+ framework** for web applications, APIs, command-
 
 The design is deliberately explicit. Deterministic configuration and service maps, lazy services, clear architectural boundaries, and lean execution paths take priority over reflection-driven discovery and hidden runtime work.
 
-[Explore the framework](https://github.com/citomni/.github/blob/main/README.md) · [Browse packages](https://github.com/orgs/citomni/repositories) · [Website](https://www.citomni.com)
+[Explore the framework](https://github.com/citomni/docs/blob/main/README.md#what-citomni-is) · [Browse packages](https://github.com/orgs/citomni/repositories) · [Website](https://www.citomni.com)
 
 ---
 
@@ -31,7 +31,7 @@ cd my-app
 
 Then add [`citomni/http`](https://github.com/citomni/http) for a web application, [`citomni/cli`](https://github.com/citomni/cli) for command-line execution, or both. [`citomni/installer`](https://github.com/citomni/installer) materializes the runtime-owned entrypoints and scaffold files.
 
-**[Read the setup guide](https://github.com/citomni/.github/blob/main/README.md#get-started)** for the next commands and links to the package manuals.
+**[Read the setup guide](https://github.com/citomni/docs/blob/main/get-started.md)** for the next commands and links to the package manuals.
 
 ---
 
