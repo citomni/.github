@@ -27,8 +27,6 @@ CitOmni is an ecosystem of libraries, providers, project skeletons, and supporti
 | Document viewing | [`citomni/pdf-viewer`](https://github.com/citomni/pdf-viewer) | Sandboxed in-browser viewer for PDF, JPEG, and PNG documents, with positioned text extraction and OCR. PDF.js and Tesseract.js ship with the package and are served by the application itself. |
 | Long-running jobs | [`citomni/jobrunner`](https://github.com/citomni/jobrunner) | DB-backed jobs executed through fresh CLI processes, with job state, logs, progress, heartbeat, and cancellation. |
 | Conversational AI | [`citomni/helloai`](https://github.com/citomni/helloai) | Normalized chat requests/responses, provider adapters, profiles, and optional DB-backed caching. |
-| Vector embeddings | [`citomni/vectorembedding`](https://github.com/citomni/vectorembedding) | Normalized embedding requests/responses and provider-specific adapters. |
-| Knowledge retrieval | [`citomni/knowledgebase`](https://github.com/citomni/knowledgebase) | Document ingest, chunking, hybrid retrieval, search, and knowledge-grounded question answering. |
 | MCP server | [`citomni/mcp`](https://github.com/citomni/mcp) | MCP endpoint for AI clients over authenticated Streamable HTTP, with fixed bearer tokens or optional single-owner OAuth, exposing only the tools the application registers in cfg. |
 | Danish public data | [`citomni/danish-public-sector-data`](https://github.com/citomni/danish-public-sector-data) | Reusable clients for selected Danish public-sector registries and data sources. |
 | Scaffold lifecycle | [`citomni/installer`](https://github.com/citomni/installer) | Discovers and materializes package-owned application files, with environment selection, repair, and synchronization. |
@@ -41,7 +39,6 @@ CitOmni is an ecosystem of libraries, providers, project skeletons, and supporti
 | [`citomni/provider-skeleton`](https://github.com/citomni/provider-skeleton) | Mode-neutral starting point for new CitOmni provider packages. |
 | [`citomni/demo-app`](https://github.com/citomni/demo-app) | Runnable reference application and guide tree: a README per folder with the rules for that kind of file in application code. It installs `citomni/demo-provider` to show the host app's side. |
 | [`citomni/demo-provider`](https://github.com/citomni/demo-provider) | Reference provider package and guide tree: a README per folder with the rules for that kind of file, and a site notices feature that shows each layer the canonical way. |
-| [`citomni/http-skeleton`](https://github.com/citomni/http-skeleton) | Older HTTP-specific application skeleton. Its documented PHP 8.2-era setup does **not** represent the current recommended starting point. |
 
 ### Documentation, governance, and repositories in preparation
 
@@ -50,6 +47,16 @@ CitOmni is an ecosystem of libraries, providers, project skeletons, and supporti
 | [`citomni/docs`](https://github.com/citomni/docs) | What CitOmni is, getting started, cross-package concepts, contracts and technical standards, and technical reports. |
 | [`citomni/.github`](https://github.com/citomni/.github) | Organization profile, shared GitHub templates, contribution policies, and security reporting. |
 | [`citomni/pdf`](https://github.com/citomni/pdf) | Public repository currently empty; **not** presented here as an installable or implemented PDF capability. |
+
+### Archived repositories
+
+These repositories are read-only on GitHub and receive no updates, including security fixes.
+
+| Repository | Responsibility or status |
+|---|---|
+| [`citomni/vectorembedding`](https://github.com/citomni/vectorembedding) | Normalized embedding requests/responses and provider-specific adapters. Its development is paused. |
+| [`citomni/knowledgebase`](https://github.com/citomni/knowledgebase) | Document ingest, chunking, hybrid retrieval, search, and knowledge-grounded question answering. It is unfinished, and its development is paused. |
+| [`citomni/http-skeleton`](https://github.com/citomni/http-skeleton) | Older HTTP-specific application skeleton. Its documented PHP 8.2-era setup does **not** represent the current recommended starting point. |
 
 Additional access-restricted or application-specific projects can exist outside this public index. For example, internal CitOmni work may involve `citomni/authenticate`, `citomni/admin`, or `citomni/devkit`. Their current distribution, access requirements, and licenses must be verified individually; their names here are **not** a promise of publicly accessible Composer packages.
 

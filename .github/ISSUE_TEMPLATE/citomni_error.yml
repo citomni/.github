@@ -151,8 +151,6 @@ body:
         - citomni/pdf-viewer
         - citomni/jobrunner
         - citomni/helloai
-        - citomni/vectorembedding
-        - citomni/knowledgebase
         - citomni/mcp
         - citomni/danish-public-sector-data
         - citomni/demo-provider
