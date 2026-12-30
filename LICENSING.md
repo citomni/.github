@@ -25,12 +25,12 @@ The source repository and its specific release are the unit of verification. The
 | Repository category | Verified examples | License or status |
 |---|---|---|
 | Application core and delivery | [`kernel`](https://github.com/citomni/kernel), [`http`](https://github.com/citomni/http), [`cli`](https://github.com/citomni/cli), [`infrastructure`](https://github.com/citomni/infrastructure) | MIT |
-| Reusable capability packages | [`image`](https://github.com/citomni/image), [`upload`](https://github.com/citomni/upload), [`pdf-viewer`](https://github.com/citomni/pdf-viewer), [`installer`](https://github.com/citomni/installer), [`jobrunner`](https://github.com/citomni/jobrunner) | MIT; the third-party assets bundled in `pdf-viewer` keep their own licenses (see [below](#third-party-dependencies-and-bundled-assets)) |
+| Reusable capability packages | [`image`](https://github.com/citomni/image), [`upload`](https://github.com/citomni/upload), [`pdf-viewer`](https://github.com/citomni/pdf-viewer), [`pdf`](https://github.com/citomni/pdf), [`installer`](https://github.com/citomni/installer), [`jobrunner`](https://github.com/citomni/jobrunner) | MIT; the third-party assets bundled in `pdf-viewer` keep their own licenses (see [below](#third-party-dependencies-and-bundled-assets)) |
 | AI and data integrations | [`helloai`](https://github.com/citomni/helloai), [`vectorembedding`](https://github.com/citomni/vectorembedding), [`knowledgebase`](https://github.com/citomni/knowledgebase), [`mcp`](https://github.com/citomni/mcp), [`danish-public-sector-data`](https://github.com/citomni/danish-public-sector-data) | MIT |
 | Skeletons and reference packages | [`app-skeleton`](https://github.com/citomni/app-skeleton), [`provider-skeleton`](https://github.com/citomni/provider-skeleton), [`demo-app`](https://github.com/citomni/demo-app), [`demo-provider`](https://github.com/citomni/demo-provider), [`http-skeleton`](https://github.com/citomni/http-skeleton) | MIT |
+| Test tools, for development only | [`testing`](https://github.com/citomni/testing) | MIT |
 | Dedicated documentation | [`citomni/docs`](https://github.com/citomni/docs) | Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) |
 | Organization documentation and policies | [`citomni/.github`](https://github.com/citomni/.github) | CC BY-SA 4.0 for documentation, as stated in its `LICENSE` |
-| Uninitialized repositories | [`citomni/pdf`](https://github.com/citomni/pdf) | No readable `LICENSE` while empty; no open-source license should be inferred |
 | Access-controlled or proprietary projects | Any non-public or separately distributed CitOmni project | Check that project's actual terms; no organization-wide default license applies |
 
 A repository name in the table does **not** certify production readiness, package publication, or ongoing support. For a current inventory, visit the [GitHub organization](https://github.com/orgs/citomni/repositories).

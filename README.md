@@ -30,6 +30,7 @@ CitOmni is an ecosystem of libraries, providers, project skeletons, and supporti
 | MCP server | [`citomni/mcp`](https://github.com/citomni/mcp) | MCP endpoint for AI clients over authenticated Streamable HTTP, with fixed bearer tokens or optional single-owner OAuth, exposing only the tools the application registers in cfg. |
 | Danish public data | [`citomni/danish-public-sector-data`](https://github.com/citomni/danish-public-sector-data) | Reusable clients for selected Danish public-sector registries and data sources. |
 | Scaffold lifecycle | [`citomni/installer`](https://github.com/citomni/installer) | Discovers and materializes package-owned application files, with environment selection, repair, and synchronization. |
+| Test tools | [`citomni/testing`](https://github.com/citomni/testing) | Suite runner, test app, test database, test server, browser driver, and temporary directories for the test suites of packages and applications. For development only, in `require-dev`. |
 
 ### Project starting points and reference packages
 
@@ -46,7 +47,7 @@ CitOmni is an ecosystem of libraries, providers, project skeletons, and supporti
 |---|---|
 | [`citomni/docs`](https://github.com/citomni/docs) | What CitOmni is, getting started, cross-package concepts, contracts and technical standards, and technical reports. |
 | [`citomni/.github`](https://github.com/citomni/.github) | Organization profile, shared GitHub templates, contribution policies, and security reporting. |
-| [`citomni/pdf`](https://github.com/citomni/pdf) | Public repository currently empty; **not** presented here as an installable or implemented PDF capability. |
+| [`citomni/pdf`](https://github.com/citomni/pdf) | PDF provider package in preparation, without a release. It checks that an upload is shaped like a PDF and has a capability report for deploys, but no PDF operation ships yet: Reading, generating, and assembling PDF files is **planned**. [Status](https://github.com/citomni/pdf#status) in its README lists each part. |
 
 ### Archived repositories
 

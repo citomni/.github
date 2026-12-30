@@ -149,10 +149,12 @@ body:
         - citomni/image
         - citomni/upload
         - citomni/pdf-viewer
+        - citomni/pdf
         - citomni/jobrunner
         - citomni/helloai
         - citomni/mcp
         - citomni/danish-public-sector-data
+        - citomni/testing
         - citomni/demo-provider
         - other/unknown
     validations:
